@@ -1,0 +1,12 @@
+{% extends "blog/base.html" %}
+
+{% block content %}
+<h2>Buscar Post</h2>
+
+<form action="/resultados/" method="get">
+    <input type="text" name="titulo" placeholder="Buscar por título">
+    <button type="submit">Buscar</button>
+</form>
+
+<a href="{% url 'index' %}">Volver al Inicio</a>
+{% endblock %}
